@@ -1,0 +1,14 @@
+diff --git a/source/discovery.py b/source/discovery.py
+index 4683260..81658b7 100644
+--- a/source/discovery.py
++++ b/source/discovery.py
+@@ -592,6 +592,9 @@ def determine_agent_behavior_type_and_extraneous_delays(simulation_parameters, d
+             simulation_parameters['transition_probabilities'] = simulation_parameters['transition_probabilities_autonomous']
+             simulation_parameters['agent_transition_probabilities'] = simulation_parameters['agent_transition_probabilities_autonomous']
+     else:
++        discover_delays = False
++        central_orchestration = central_orchestration_parameter
++        simulation_parameters['central_orchestration'] = central_orchestration_parameter
+         if discover_delays:
+             simulation_parameters['timers'] = timers_extr
+         else:

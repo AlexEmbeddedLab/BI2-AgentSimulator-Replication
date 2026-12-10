@@ -1,0 +1,159 @@
+{
+  "version": "1.0.0",
+  "created_utc": "2026-12-10T21:20:50.814093+00:00",
+  "desktop": "/home/alex/Desktop",
+  "options": {
+    "python": "/home/alex/Desktop/AgentSimulator-main/.venv/bin/python",
+    "screen_batches": 2,
+    "screen_runs": 10,
+    "confirm_batches": 5,
+    "confirm_runs": 10,
+    "top": 4,
+    "timeout_minutes": 0,
+    "no_confirm": false
+  },
+  "candidates": [
+    {
+      "id": "current__central_no_delay",
+      "variant": "current",
+      "setting": "central_no_delay"
+    },
+    {
+      "id": "current__central_with_delay",
+      "variant": "current",
+      "setting": "central_with_delay"
+    },
+    {
+      "id": "current__autonomous_no_delay",
+      "variant": "current",
+      "setting": "autonomous_no_delay"
+    },
+    {
+      "id": "current__autonomous_with_delay",
+      "variant": "current",
+      "setting": "autonomous_with_delay"
+    },
+    {
+      "id": "current__automatic",
+      "variant": "current",
+      "setting": "automatic"
+    },
+    {
+      "id": "hybrid__central_no_delay",
+      "variant": "hybrid",
+      "setting": "central_no_delay"
+    },
+    {
+      "id": "hybrid__central_with_delay",
+      "variant": "hybrid",
+      "setting": "central_with_delay"
+    },
+    {
+      "id": "hybrid__autonomous_no_delay",
+      "variant": "hybrid",
+      "setting": "autonomous_no_delay"
+    },
+    {
+      "id": "hybrid__autonomous_with_delay",
+      "variant": "hybrid",
+      "setting": "autonomous_with_delay"
+    },
+    {
+      "id": "hybrid__automatic",
+      "variant": "hybrid",
+      "setting": "automatic"
+    },
+    {
+      "id": "hybrid_raw__central_no_delay",
+      "variant": "hybrid_raw",
+      "setting": "central_no_delay"
+    },
+    {
+      "id": "hybrid_raw__central_with_delay",
+      "variant": "hybrid_raw",
+      "setting": "central_with_delay"
+    },
+    {
+      "id": "hybrid_raw__autonomous_no_delay",
+      "variant": "hybrid_raw",
+      "setting": "autonomous_no_delay"
+    },
+    {
+      "id": "hybrid_raw__autonomous_with_delay",
+      "variant": "hybrid_raw",
+      "setting": "autonomous_with_delay"
+    },
+    {
+      "id": "hybrid_raw__automatic",
+      "variant": "hybrid_raw",
+      "setting": "automatic"
+    },
+    {
+      "id": "new_raw__central_no_delay",
+      "variant": "new_raw",
+      "setting": "central_no_delay"
+    },
+    {
+      "id": "new_raw__central_with_delay",
+      "variant": "new_raw",
+      "setting": "central_with_delay"
+    },
+    {
+      "id": "new_raw__autonomous_no_delay",
+      "variant": "new_raw",
+      "setting": "autonomous_no_delay"
+    },
+    {
+      "id": "new_raw__autonomous_with_delay",
+      "variant": "new_raw",
+      "setting": "autonomous_with_delay"
+    },
+    {
+      "id": "new_raw__automatic",
+      "variant": "new_raw",
+      "setting": "automatic"
+    },
+    {
+      "id": "historical__central_no_delay",
+      "variant": "historical",
+      "setting": "central_no_delay"
+    },
+    {
+      "id": "historical__automatic",
+      "variant": "historical",
+      "setting": "automatic"
+    }
+  ],
+  "source_files": {
+    "current": {
+      "simulate.py": "28714cac18c9121e8340ea989ddd6638132bba0504d940ba797aa96eee1ba400",
+      "source/discovery.py": "a83d53d7099c2fa517bf164a4f5a34bd3eb7b4d01d93315ef8386d54a9de9e8c",
+      "source/agents/resource.py": "719481a64deb659397746d8b611f188d5f69a098e304c8dc41ccfccd77848056"
+    },
+    "hybrid": {
+      "simulate.py": "28714cac18c9121e8340ea989ddd6638132bba0504d940ba797aa96eee1ba400",
+      "source/discovery.py": "a83d53d7099c2fa517bf164a4f5a34bd3eb7b4d01d93315ef8386d54a9de9e8c",
+      "source/agents/resource.py": "bb812488ff541e00cd2b41ba6dd8c965bac076b5fbfadc6c745ec5830519df10"
+    },
+    "hybrid_raw": {
+      "simulate.py": "28714cac18c9121e8340ea989ddd6638132bba0504d940ba797aa96eee1ba400",
+      "source/discovery.py": "29a608c1f560ef46b87a21df21f945517cc6e61cc0b9d8323fac5cfd856e9510",
+      "source/agents/resource.py": "bb812488ff541e00cd2b41ba6dd8c965bac076b5fbfadc6c745ec5830519df10"
+    },
+    "new_raw": {
+      "simulate.py": "28714cac18c9121e8340ea989ddd6638132bba0504d940ba797aa96eee1ba400",
+      "source/discovery.py": "a83d53d7099c2fa517bf164a4f5a34bd3eb7b4d01d93315ef8386d54a9de9e8c",
+      "source/agents/resource.py": "719481a64deb659397746d8b611f188d5f69a098e304c8dc41ccfccd77848056"
+    },
+    "historical": {
+      "simulate.py": "42c11b722600d5d3e8d0ca76e4cec0cf502205a233fa156ae6b165346932f374",
+      "source/discovery.py": "2b3debc59e228431b0b1e2ab1846a0f4102112b4cd08cd4373f4a2803e6ac992",
+      "source/agents/resource.py": "bb812488ff541e00cd2b41ba6dd8c965bac076b5fbfadc6c745ec5830519df10",
+      "git_head": "47aa5b2170d3e39d4d8ce0b552e33beb4ea0e406",
+      "tracked_source_changes": "M source/discovery.py"
+    }
+  },
+  "canonical_input_sha256": "dfb1af51262c8218fe79fb7d19ee3e2d66f20f218215b263bb4a8d9ef5ebaa7a",
+  "canonical_test_sha256": "2916a2067a316757affbb997d0a61ce2f7b7a397f7e52bd2e7b2f680c61b8d84",
+  "warning": "Monte Carlo matching does not identify authors' exact historical setup"
+}

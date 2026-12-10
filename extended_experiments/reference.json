@@ -1,0 +1,38 @@
+{
+  "archived_log_count": 10,
+  "archived_log_hashes": {
+    "simulated_log_0.csv": "0df224033d1adeabb9cbb7e9dbc288b51c613369e52402d3b98bb9853cf04ffd",
+    "simulated_log_1.csv": "962f90f925a13337dda5f2111d43866882ddcf9eae7ddc2dc3a2c28a4b020d2b",
+    "simulated_log_2.csv": "fb13256bcfaecf8e3886a5a8ee3ca415510f26e238978dce1292ad9f8ec39501",
+    "simulated_log_3.csv": "9c84ed642bfdf166b7ef63cbe4e6b4eae150bde96c20f8f86f37b51faef35682",
+    "simulated_log_4.csv": "843e275ac04a42100a9328a5a570a2c27bc5b4e16155c14e8feebc1eef088c67",
+    "simulated_log_5.csv": "dff0167acf7959d658c8f93172df69fd3c1e1e7434d4223ac48899db4daa42d3",
+    "simulated_log_6.csv": "9b0e36231a7225530133dd4b54fa3ce79094a26b9f920e029aee4cf4c176e7ca",
+    "simulated_log_7.csv": "35de039115a460734d9997fdbd3399c40bc458c23fcb3826606369c3d63b828b",
+    "simulated_log_8.csv": "898acb2e6300242672079d5dc8cf595d02ea325ea18ededd65805c7055f0679a",
+    "simulated_log_9.csv": "9e48c419ea85901251b1fa08a2cf66d728ded0e5b895cc0c9dbaa94de8fca9c7"
+  },
+  "archived_means": {
+    "NGD": 0.07968429756682757,
+    "AEDD": 2.9713850118786778,
+    "CEDD": 0.22136992507414693,
+    "REDD": 1.381343802563936,
+    "CTDD": 1.5945000000000007
+  },
+  "archived_stddevs": {
+    "NGD": 0.018728579921691635,
+    "AEDD": 0.7956651028287948,
+    "CEDD": 0.02660322407807454,
+    "REDD": 0.5502370315014096,
+    "CTDD": 0.6419737360498315
+  },
+  "published": {
+    "NGD": 0.07,
+    "AEDD": 2.78,
+    "CEDD": 0.21,
+    "REDD": 1.34,
+    "CTDD": 1.49
+  },
+  "archived_mean_case_hours": 12.646193986081482,
+  "archived_mean_overnight_pct": 0.0
+}

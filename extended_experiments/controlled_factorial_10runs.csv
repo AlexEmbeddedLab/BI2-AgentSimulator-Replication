@@ -1,0 +1,6 @@
+variant,scheduler,duration,NGD,AEDD,CEDD,REDD,CTDD,overnight_pct,mean_case_hours
+current,new,adjusted,0.0636,3.1507,0.2443,2.055,3.39,4.3162,14.5216
+hybrid,old,adjusted,0.065,2.9615,0.2228,2.1246,2.813,0,13.9232
+hybrid_raw,old,raw,0.0846,3.1251,0.2252,1.4885,1.574,0,12.5849
+new_raw,new,raw,0.0657,2.9795,0.2349,1.4526,2.128,3.9695,13.2693
+historical,dec2024,original,0.0799,2.5853,0.2217,1.5096,2.0565,0,13.1688

@@ -1,0 +1,5 @@
+candidate,runs,score_archived,abs_pct_error_archived,NGD,AEDD,CEDD,REDD,CTDD,overnight_pct
+hybrid_raw__central_no_delay,50,0.0724,7.3502,0.0708,2.983,0.2278,1.5154,1.7951,0
+historical__central_no_delay,50,0.0792,8.112,0.0725,2.8681,0.2126,1.4793,1.8655,0
+historical__automatic,50,0.0939,9.7816,0.0743,3.0357,0.2052,1.5664,1.9019,0
+new_raw__central_with_delay,50,0.1136,11.2697,0.0643,3.0033,0.2403,1.2698,1.904,3.9974

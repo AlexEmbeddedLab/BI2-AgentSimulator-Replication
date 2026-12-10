@@ -1,0 +1,36 @@
+variant,test,method,expected,actual,status
+current,within_shift,is_within_calendar,True,True,PASS
+current,cross_shift_boundary,is_within_calendar,False,False,PASS
+current,cross_midnight_false_acceptance,is_within_calendar,False,True,FAIL
+current,after_shift_start,is_within_calendar,False,False,PASS
+current,weekend,is_within_calendar,False,False,PASS
+current,late_start_in_calendar,start_time_in_calendar,False,True,FAIL
+current,resume_next_shift,add_off_time_to_end_time,2023-04-21 07:10:00+00:00,2023-04-21 07:10:00+00:00,PASS
+historical,within_shift,is_within_calendar,True,True,PASS
+historical,cross_shift_boundary,is_within_calendar,False,False,PASS
+historical,cross_midnight_false_acceptance,is_within_calendar,False,True,FAIL
+historical,after_shift_start,is_within_calendar,False,False,PASS
+historical,weekend,is_within_calendar,False,False,PASS
+historical,late_start_in_calendar,start_time_in_calendar,False,,not_present
+historical,resume_next_shift,add_off_time_to_end_time,2023-04-21 07:10:00+00:00,,not_present
+hybrid,within_shift,is_within_calendar,True,True,PASS
+hybrid,cross_shift_boundary,is_within_calendar,False,False,PASS
+hybrid,cross_midnight_false_acceptance,is_within_calendar,False,True,FAIL
+hybrid,after_shift_start,is_within_calendar,False,False,PASS
+hybrid,weekend,is_within_calendar,False,False,PASS
+hybrid,late_start_in_calendar,start_time_in_calendar,False,,not_present
+hybrid,resume_next_shift,add_off_time_to_end_time,2023-04-21 07:10:00+00:00,,not_present
+hybrid_raw,within_shift,is_within_calendar,True,True,PASS
+hybrid_raw,cross_shift_boundary,is_within_calendar,False,False,PASS
+hybrid_raw,cross_midnight_false_acceptance,is_within_calendar,False,True,FAIL
+hybrid_raw,after_shift_start,is_within_calendar,False,False,PASS
+hybrid_raw,weekend,is_within_calendar,False,False,PASS
+hybrid_raw,late_start_in_calendar,start_time_in_calendar,False,,not_present
+hybrid_raw,resume_next_shift,add_off_time_to_end_time,2023-04-21 07:10:00+00:00,,not_present
+new_raw,within_shift,is_within_calendar,True,True,PASS
+new_raw,cross_shift_boundary,is_within_calendar,False,False,PASS
+new_raw,cross_midnight_false_acceptance,is_within_calendar,False,True,FAIL
+new_raw,after_shift_start,is_within_calendar,False,False,PASS
+new_raw,weekend,is_within_calendar,False,False,PASS
+new_raw,late_start_in_calendar,start_time_in_calendar,False,True,FAIL
+new_raw,resume_next_shift,add_off_time_to_end_time,2023-04-21 07:10:00+00:00,2023-04-21 07:10:00+00:00,PASS

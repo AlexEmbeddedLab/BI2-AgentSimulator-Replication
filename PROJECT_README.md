@@ -163,3 +163,12 @@ The repository combines the **original AgentSimulator implementation and dataset
 ## Attribution
 
 The original AgentSimulator source code, reference logs, and input dataset come from Kirchdorfer et al.'s public repository and remain credited to the authors. The experimental commands, run outputs, independent evaluation, and comparison are the course group's replication work. Preserve `LICENSE` from the original repository.
+
+
+## Extended historical-version reproducibility investigation (December 2026)
+
+**Update:** After completing the original automatic-central versus autonomous ten-run replication documented above, we investigated a discrepancy between the published Loan Application timing metrics and the publicly available newer AgentSimulator implementation. We compared a December 2024 upstream revision (with a disclosed three-line manual-configuration repair), the newer downloaded code, and experimental scheduler/duration hybrids. We also screened 22 valid setups and confirmed four finalists with 50 fresh runs each.
+
+**Do not replace the original replication results above:** they remain the baseline result of the group's initial project. The historical experiments are a separate reproducibility investigation. The 2024 historical central/no-delay experiment achieved **NGD 0.0732, AEDD 2.7811, CEDD 0.2126, REDD 1.5059, CTDD 1.6410** in a ten-run controlled comparison; the original newer-code central run had **CTDD 3.1890**. In the 50-run confirmation, the complete historical setup had **8.11%** average absolute percentage deviation across five metrics from the authors' archived-log scores; the best *experimental* hybrid had **7.35%**. The hybrid is **not** an official authors' implementation and these matches do not establish which exact version produced the published results.
+
+See **[EXTENDED_REPLICATION_FINDINGS.md](EXTENDED_REPLICATION_FINDINGS.md)** for methods, evidence, tables, caveats, failures and presentation guidance. The supporting summary CSVs, source fingerprints, scripts and exact sweep report are organized in **[extended_experiments/](extended_experiments/)** and **[tools/](tools/)**.

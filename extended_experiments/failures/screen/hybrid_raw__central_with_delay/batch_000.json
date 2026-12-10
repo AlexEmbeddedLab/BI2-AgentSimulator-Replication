@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-10T21:36:53.808643+00:00",
+  "phase": "screen",
+  "candidate": {
+    "id": "hybrid_raw__central_with_delay",
+    "variant": "hybrid_raw",
+    "setting": "central_with_delay"
+  },
+  "batch": 0,
+  "workspace": "/home/alex/Desktop/AgentSimulator-Sweep-20261210-222050/workspaces/screen/hybrid_raw__central_with_delay/batch_000",
+  "console": "/home/alex/Desktop/AgentSimulator-Sweep-20261210-222050/console/screen/hybrid_raw__central_with_delay/batch_000.log",
+  "error": "RuntimeError: Negative activity durations in /home/alex/Desktop/AgentSimulator-Sweep-20261210-222050/workspaces/screen/hybrid_raw__central_with_delay/batch_000/simulated_data/LoanApp.csv/orchestrated/simulated_log_0.csv: {'events': 1500, 'invalid_timestamp_rows': 0, 'cases': 200, 'resources': 19, 'activities': 12, 'negative_activity_durations': 2, 'zero_duration_events': 0, 'overnight_activities': 0, 'overnight_pct': 0.0, 'mean_activity_hours': 0.3350186617634302, 'p95_activity_hours': 1.0045284087794997, 'mean_case_hours': 12.377296658460477, 'median_case_hours': 3.3108419073479167, 'p95_case_hours': 65.98148969414557, 'positive_adjacent_gaps': 142, 'adjacent_gaps_crossing_midnight': 73, 'adjacent_overlaps': 4, 'adjacent_gaps_8h_or_more': 72}",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/alex/Desktop/agentsimulator_sweep.py\", line 316, in execute_batch\n    raise RuntimeError(f'Negative activity durations in {file}: {stats}')\nRuntimeError: Negative activity durations in /home/alex/Desktop/AgentSimulator-Sweep-20261210-222050/workspaces/screen/hybrid_raw__central_with_delay/batch_000/simulated_data/LoanApp.csv/orchestrated/simulated_log_0.csv: {'events': 1500, 'invalid_timestamp_rows': 0, 'cases': 200, 'resources': 19, 'activities': 12, 'negative_activity_durations': 2, 'zero_duration_events': 0, 'overnight_activities': 0, 'overnight_pct': 0.0, 'mean_activity_hours': 0.3350186617634302, 'p95_activity_hours': 1.0045284087794997, 'mean_case_hours': 12.377296658460477, 'median_case_hours': 3.3108419073479167, 'p95_case_hours': 65.98148969414557, 'positive_adjacent_gaps': 142, 'adjacent_gaps_crossing_midnight': 73, 'adjacent_overlaps': 4, 'adjacent_gaps_8h_or_more': 72}\n",
+  "elapsed_seconds": 32.79
+}
